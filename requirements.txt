@@ -1,0 +1,6 @@
+ollama
+click
+rich
+prompt_toolkit
+gitpython
+graphifyy

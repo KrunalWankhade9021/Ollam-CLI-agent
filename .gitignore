@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.*
+*.log
+*.db
+*.sqlite3
+graphify-out/
+.graphify_cache/
+cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
